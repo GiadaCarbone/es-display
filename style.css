@@ -1,0 +1,12 @@
+div {
+  width: 800px;
+  height: 200px;
+  background-color: lightgreen;
+}
+div {
+  width: 800px;
+  height: 200px;
+  min-height: 150px;
+  max-width: 900px;
+  background-color: lightgreen;
+}
